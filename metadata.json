@@ -1,0 +1,8 @@
+{
+  "name": "Terminal Launcher Icon",
+  "description": "Launch Ptyxis terminal from the top bar",
+  "uuid": "terminal-launcher-icon@example.com",
+  "shell-version": [
+    "49"
+  ]
+}
